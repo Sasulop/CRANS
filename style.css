@@ -158,6 +158,43 @@ body{
 .intro-first-title{
     font-weight: bold;
 }
+/*--------------------------PRODUCTS----------------------*/
+
+.products-container{
+    margin-top: 7.4vh;
+    display: flex;
+    flex-direction: column;
+}
+.products-title{
+    font-family: "Gilroy";
+    font-size: 2.96vh;
+    line-height:3.33vh;
+    color: #151716;
+}
+.products{
+    display: flex;
+    margin-top: 2.59vh;
+    justify-content: space-between;
+}
+.product{
+    position: relative;
+}
+.product-name{
+    position: absolute;
+    color: white;
+    font-family:"Gilroy" ;
+    font-size: 1.85vh;
+    line-height: 2.31vh;
+    font-weight: 700;
+    bottom: 2vh;
+    left: 1.25vw;
+
+}
+.products > img{
+    max-width:14.95vw ;
+}
+
+
 /*--------------------------FONTS----------------------*/
 
 @font-face {

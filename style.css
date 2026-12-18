@@ -92,7 +92,7 @@ body{
 .description-right{
     position: relative;
 }
-.description-price{
+.price-button{
     font-family: "PT Sans";
     font-size: 2.22vh;
     line-height: 2.22vh;
@@ -100,6 +100,9 @@ body{
     background-color: #FF7028;
     color:white;
     position: absolute;
+}
+.description-price{
+    
     top:28.43vh;
     left: 6.3vw;
 }
@@ -164,6 +167,7 @@ body{
     margin-top: 7.4vh;
     display: flex;
     flex-direction: column;
+    margin-bottom:9.25vh ;
 }
 .products-title{
     font-family: "Gilroy";
@@ -175,6 +179,8 @@ body{
     display: flex;
     margin-top: 2.59vh;
     justify-content: space-between;
+    align-items: end;
+    
 }
 .product{
     position: relative;
@@ -195,6 +201,72 @@ body{
 }
 
 
+/*--------------------------COLLECTIONS----------------------*/
+.collections{
+    display: flex;
+}
+.collections  > *, .collections-img{
+    width: 50vw;
+}
+.collections-img > img{
+    max-width: 100%;
+    max-height: 61.57vh;
+}
+.collections_img{
+    
+    position: relative;
+}
+.collections-content{
+    margin-left: 18.75vw;
+    margin-right:3.65vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.collections-top> p{
+    color: #BEBEBE;
+    font-family: "PT Sans";
+    font-size:1.6vh;
+    line-height:2.59vh ;
+}
+.collections-all >span{
+    color:#BEBEBE;
+    font-family: "PT Sans";
+    font-size: 1.48vh;
+    line-height: 2.22vh;
+    margin-left:0.78vw ;
+   
+}
+.collections-all{
+     margin-top: 2.4vh;
+    margin-bottom: 3.51vh;
+}
+.collections-title{
+    margin-top: 6.2vh;
+    color: white!important;
+    font-family: "Gilroy"!important;
+    font-weight: 400!important;
+    font-size: 2.96vh!important;
+    line-height: 3.33vh!important;
+}
+.collections-img-title{
+    color: white;
+    font-size:1.66vh;
+    line-height: 3.2vh;
+    letter-spacing: 2px;
+    position: absolute;
+    font-family:"PT Sans" ;
+    font-weight: 700;
+}
+.collections-img-title{
+    top:7.04vh;
+    left:4.11vw ;
+}
+.collections-button{
+    top:10.55vh;
+    left:4.11vw ;
+}
 /*--------------------------FONTS----------------------*/
 
 @font-face {
